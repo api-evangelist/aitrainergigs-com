@@ -72,16 +72,107 @@ AITrainerGigs operates an online job board that connects AI trainers and data an
 
 Everything profiled for AITrainerGigs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aitrainergigs-com/](https://apis.io/providers/aitrainergigs-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (3)
+
+- [AITrainerGigs Jobs API](https://apis.io/apis/aitrainergigs-com/aitrainergigs-com-jobs-api/) — The Jobs API from AITrainerGigs, for jobs.
+- [AITrainerGigs Pay API](https://apis.io/apis/aitrainergigs-com/aitrainergigs-com-pay-api/) — The Pay API from AITrainerGigs, for pay.
+- [AITrainerGigs Platforms API](https://apis.io/apis/aitrainergigs-com/aitrainergigs-com-platforms-api/) — The Platforms API from AITrainerGigs, for platforms.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AITrainerGigs Agentic Access](https://apis.io/agentic-access/aitrainergigs-com/aitrainergigs-com-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [JobSearch](https://apis.io/schemas/aitrainergigs-com/aitrainergigs-com-job-search/)
+- [PaySummary](https://apis.io/schemas/aitrainergigs-com/aitrainergigs-com-pay-summary/)
+- [Platform](https://apis.io/schemas/aitrainergigs-com/aitrainergigs-com-platform/)
+- [PlatformSummary](https://apis.io/schemas/aitrainergigs-com/aitrainergigs-com-platform-summary/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aitrainergigs Com Context](https://apis.io/jsonld/aitrainergigs-com/aitrainergigs-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AITrainerGigs API Rules](https://apis.io/rules/aitrainergigs-com/aitrainergigs-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AITrainerGigs Domain Security](https://apis.io/security/aitrainergigs-com/aitrainergigs-com-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://aitrainergigs.com/)
 - [Documentation](https://aitrainergigs.com/developers)
+- [API reference](https://aitrainergigs.com/openapi.json)
+- [Blog](https://aitrainergigs.com/blog)
+- [Terms of service](https://aitrainergigs.com/terms)
+- [Privacy policy](https://aitrainergigs.com/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/aitrainergigs-com/](https://apis.io/providers/aitrainergigs-com/).
+**Kin Score 41.2** — developing · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 19.0 |
+| Access clarity | 27.7 |
+
+**Agent readiness 34.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aitrainergigs-com/](https://apis.io/providers/aitrainergigs-com/).
 
 ## How this profile is made
 
