@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AITrainerGigs is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+AITrainerGigs operates an online job board that connects AI trainers and data annotators with companies seeking to label, evaluate, and improve artificial intelligence models. The platform lists thousands of remote gigs, allowing workers to filter opportunities by country, domain, and pay rate, and offers free application without registration. It serves as a marketplace for AI training work, providing a searchable catalog of tasks and facilitating connections between freelancers and AI development teams.
 
-**Areas:** Company
+**Areas:** Company · AI · Freelance · DataAnnotation · RemoteWork
 
 ## AITrainerGigs on APIs.io
 
